@@ -2,8 +2,8 @@
 <html lang="en">
    <head>
       <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-      <title>Hospital</title>
-      <meta content="width=device-width, initial-scale=1.0, shrink-to-fit=no" name="viewport"/>
+      <title>Event Management</title>
+      <meta name="csrf-token" content="{{ csrf_token() }}">
       <link rel="icon" href="{{ asset('public/admin/images/Final-Logo-BMS 2 (1) - Copy.png') }}" type="image/x-icon" />
       <link href="https://cdnjs.cloudflare.com/ajax/libs/summernote/0.8.20/summernote-lite.min.css" rel="stylesheet">
       <!--css files-->
@@ -365,8 +365,8 @@
       <script src="{{ asset('public/admin/assets/js/kaiadmin.min.js') }}"></script>
       <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
       <script src="https://cdnjs.cloudflare.com/ajax/libs/summernote/0.8.20/summernote-lite.min.js"></script>
-      <script src="{{ asset('public/admin/assets/js/setting-demo.js') }}"></script>
-      <script src="{{ asset('public/admin/assets/js/demo.js') }}"></script>
+      <!-- <script src="{{ asset('public/admin/assets/js/setting-demo.js') }}"></script>
+      <script src="{{ asset('public/admin/assets/js/demo.js') }}"></script> -->
       <script src="{{ asset('public/admin/assets/js/plugin/webfont/webfont.min.js') }}"></script>
       <script>
          WebFont.load({

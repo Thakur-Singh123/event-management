@@ -2,7 +2,7 @@
 <html lang="en">
    <head>
       <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-      <title>Hospital</title>
+      <title>Event Management</title>
       <meta content="width=device-width, initial-scale=1.0, shrink-to-fit=no" name="viewport"/>
       <link rel="icon" href="{{ asset('public/admin/images/Final-Logo-BMS 2 (1) - Copy.png') }}" type="image/x-icon" />
       <link href="https://cdnjs.cloudflare.com/ajax/libs/summernote/0.8.20/summernote-lite.min.css" rel="stylesheet">
@@ -18,7 +18,7 @@
    </head>
    <body>
       <div class="wrapper">
-         @include('admin.sidebar.sidebar')
+         @include('organizer.sidebar.sidebar')
          <div class="main-panel">
             <div class="main-header">
                <div class="main-header-logo">
@@ -365,8 +365,8 @@
       <script src="{{ asset('public/admin/assets/js/kaiadmin.min.js') }}"></script>
       <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
       <script src="https://cdnjs.cloudflare.com/ajax/libs/summernote/0.8.20/summernote-lite.min.js"></script>
-      <script src="{{ asset('public/admin/assets/js/setting-demo.js') }}"></script>
-      <script src="{{ asset('public/admin/assets/js/demo.js') }}"></script>
+      <!-- <script src="{{ asset('public/admin/assets/js/setting-demo.js') }}"></script>
+      <script src="{{ asset('public/admin/assets/js/demo.js') }}"></script> -->
       <script src="{{ asset('public/admin/assets/js/plugin/webfont/webfont.min.js') }}"></script>
       <script>
          WebFont.load({
@@ -424,7 +424,7 @@
       <script>
          $(document).ready(function() {
             $('#summernote').summernote({
-               height: 350,
+               height: 100,
                placeholder: 'Enter description here...'
             });
          });

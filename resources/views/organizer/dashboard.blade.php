@@ -1,4 +1,4 @@
-@extends('admin.layouts.master')
+@extends('organizer.layouts.master')
 @section('content')
   <div class="container">
           <div class="page-inner">

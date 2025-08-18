@@ -29,6 +29,27 @@
               <p>Dashboard</p>
             </a>
         </li>
+       @php 
+          $isEventsActive = Request::is('organizer/events','organizer/event-create','organizer/edit-event/*','organizer/event/*');
+        @endphp
+         <li class="nav-item {{ $isEventsActive ? 'active' : '' }}">
+          <a data-bs-toggle="collapse" href="#eventsMenu" aria-expanded="{{ $isEventsActive ? 'true' : 'false' }}">
+            <i class="fas fa-file-alt"></i>
+              <p>Events</p>
+            <span class="caret"></span>
+          </a>
+          <div class="collapse {{ $isEventsActive ? 'show' : '' }}" id="eventsMenu">
+            <ul class="nav nav-collapse">
+              <li class="{{ Request::is('organizer/event') || Request::is('organizer/event-create') || Request::is('organizer/edit-event/*') || Request::is('organizer/event/*') ? 'active' : '' }}">
+                <a href="{{ url('organizer/events') }}">
+                  <span class="sub-item">All Events</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </li>
+
+
         <!--logout section-->
         <li class="nav-item">
           <a href="{{ route('logout') }}" class="nav-link"  onclick="event.preventDefault();
